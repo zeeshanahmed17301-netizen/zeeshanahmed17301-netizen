@@ -64,6 +64,7 @@ I'm a Software Engineering graduate interested in building practical web applica
 ### 📫 Connect With Me
 
 - GitHub: [zeeshanahmed17301-netizen](https://github.com/zeeshanahmed17301-netizen)
+- Gmail: zeeshanahmed17301@gmail.com
 
 ---
 
