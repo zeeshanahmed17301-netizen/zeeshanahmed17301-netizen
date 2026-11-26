@@ -1,4 +1,4 @@
-# Hi, I'm Zeeshan Ahmed 👋
+# Hi, I'm Zeshan Ahmed 👋
 
 ### Software Engineering Graduate | Web Developer | MERN Stack Developer
 
